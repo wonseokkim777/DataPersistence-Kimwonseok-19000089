@@ -1,0 +1,12 @@
+.vs/
+x64/
+Debug/
+*.user
+*.aps
+*.ncb
+*.suo
+*.pdb
+*.ilk
+*.obj
+*.exe
+*.json
